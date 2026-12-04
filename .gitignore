@@ -1,0 +1,23 @@
+# Data (downloaded by src/sutlari_cek.py)
+data/
+*.csv
+
+# Videos
+*.mp4
+*.mov
+*.mkv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
