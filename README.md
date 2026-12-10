@@ -28,7 +28,7 @@ v2 halves the log-loss gap to StatsBomb (0.026 → 0.013).
 *Effect of each shot-context feature with distance and angle held fixed. Each bar is compared with a reference: foot, open play, normal technique, regular play.*
 
 - **Headers look easier than they are.** Raw data shows headers score more often than footed shots (11.2% vs 9.0%), but only because they are taken much closer to goal (median 9.5 vs 21 yards). At the same distance, a header converts at roughly half the rate of a footed shot.
-- **Pressure matters for headers, not for feet.** Within 9 yards, headers under pressure (contested aerial duels) score 12% vs 25% unpressured, while pressure barely changes footed shots. A `pressure × distance` interaction did not help; `pressure × header` captures the real effect.
+- **Pressure matters for headers, not for feet.** Within 9 yards, headers under pressure (contested aerial duels) score 12% vs 25% unpressured, while pressure barely changes footed shots. A pressure × distance interaction did not help. A pressure × header term captures the real effect; its score gain is within noise, so it is kept for interpretability rather than accuracy.
 - **Direct free kicks beat open-play shots from the same spot.** Long-range open-play shots are often blocked; a free kick from the same distance is a cleaner strike.
 - **Counter-attacks and one-on-ones** raise goal probability; **volleys and overhead kicks** lower it.
 - Rare categories (fewer than 50 shots) are grouped as `Nadir` to avoid learning rules from a handful of shots.
